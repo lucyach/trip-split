@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Split - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Trip Split Calculator</h1>
+            <p>Track expenses and calculate who owes what</p>
+        </header>
+
+        <main>
+            <!-- Add Expense Form -->
+            <section class="add-expense">
+                <h2>Add New Expense</h2>
+                <form id="expense-form">
+                    <div class="form-group">
+                        <label for="expense-title">Title:</label>
+                        <input type="text" id="expense-title" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="payer">Who paid?</label>
+                        <select id="payer" name="payer" required>
+                            <option value="">Select who paid</option>
+                            <option value="Lucy">Lucy</option>
+                            <option value="Lena">Lena</option>
+                            <option value="Maya">Maya</option>
+                            <option value="Amelia">Amelia</option>
+                            <option value="William">William</option>
+                            <option value="Mozi">Mozi</option>
+                            <option value="Presley">Presley</option>
+                            <option value="Iris">Iris</option>
+                            <option value="Zoe">Zoe</option>
+                            <option value="Skye">Skye</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Amount:</label>
+                        <input type="number" id="amount" name="amount" min="0" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Who is splitting this expense?</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="splitters" value="Lucy" checked> Lucy</label>
+                            <label><input type="checkbox" name="splitters" value="Lena" checked> Lena</label>
+                            <label><input type="checkbox" name="splitters" value="Maya" checked> Maya</label>
+                            <label><input type="checkbox" name="splitters" value="Amelia" checked> Amelia</label>
+                            <label><input type="checkbox" name="splitters" value="William" checked> William</label>
+                            <label><input type="checkbox" name="splitters" value="Mozi" checked> Mozi</label>
+                            <label><input type="checkbox" name="splitters" value="Presley" checked> Presley</label>
+                            <label><input type="checkbox" name="splitters" value="Iris" checked> Iris</label>
+                            <label><input type="checkbox" name="splitters" value="Zoe" checked> Zoe</label>
+                            <label><input type="checkbox" name="splitters" value="Skye" checked> Skye</label>
+                        </div>
+                    </div>
+
+                    <button type="submit">Add Expense</button>
+                </form>
+            </section>
+
+            <!-- Expenses List -->
+            <section class="expenses-list">
+                <h2>Expenses</h2>
+                <div id="expenses-container">
+                    <p class="no-expenses">No expenses added yet.</p>
+                </div>
+            </section>
+
+            <!-- Balance Summary -->
+            <section class="balance-summary">
+                <h2>Balance Summary</h2>
+                <div id="balance-container">
+                    <p class="no-balance">Add expenses to see balance information.</p>
+                </div>
+            </section>
+
+            <!-- Debt Settlement -->
+            <section class="debt-settlement">
+                <h2>Optimized Settlements</h2>
+                <div id="settlement-container">
+                    <p class="no-settlements">Add expenses to see settlement suggestions.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
